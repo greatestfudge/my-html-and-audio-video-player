@@ -1,0 +1,34 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HTML Audio and Video Lab</title>
+</head>
+<body background="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fi.pinimg.com%2Foriginals%2F41%2F90%2F46%2F41904675d758ab710a28c7e9a321400a.jpg&f=1&nofb=1&ipt=da33716d0bab5c78d26f66ad2fa1764c356d828dd85e9e5f35612203ef3bbb3b" width="640">
+<h1>
+  <font color="#21BCFF">
+my first "real" front end project
+</font>
+</h1>
+<section>
+<h2> the song from Project Hail Mary which define humanity and other contemporaries </h2>
+<video controls width="640" height="400" poster="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.datocms-assets.com%2F54053%2F1633957378-1633363882-harry-styles-love-on-tour.jpeg%3Fauto%3Dformat%26fit%3Dmax%26w%3D1200&f=1&nofb=1&ipt=68dda4a5aac6d629b7751bcd9500914d72256ee5f6e1ab5d34663cceed660dee">
+<source src="https://cdn.freecodecamp.org/curriculum/labs/what-is-the-map-method-and-how-does-it-work.mp4" type="video/mp4"></source>
+</video>
+<figcaption><font color="#21BCFF"><strong>&lt; figcaption&gt;as you probably can see, I wasnt able to link to the yt-video through the video element. So I watched an indian man explain to me how I should embed a yt link and did that instead. Below you will see this link &lt;/figcaption&gt;</font></strong></figcaption> 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/qN4ooNx77u0?si=tdEF8ebcHlFGswml" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<figcaption><strong>here it is instead.</strong></figcaption>
+</section>
+<section>
+  <h2>Just a song free of freecodecamp since I dont really know how to add my own stuff without needing to download the right type of file</h2>
+  <audio loop controls src="https://cdn.freecodecamp.org/curriculum/js-music-player/sailing-away.mp3">
+  </section>
+  <p><strong>And this is the final assignment of this project. Learnt some new things e.g. how to add color to my text and a background.</strong></p>
+</body>
+</html>
+
+** end of index.html **
+
